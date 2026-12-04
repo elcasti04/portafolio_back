@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+    <title>Portafolio | Escritorio</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./renderer.js" defer></script>
+</head>
+<body>
+    <main class="shell">
+        <section id="auth-view" class="auth-card">
+            <p class="eyebrow">PORTAFOLIO · ESCRITORIO</p>
+            <h1 id="auth-title">Bienvenido</h1>
+            <p class="muted" id="auth-subtitle">Inicia sesión para continuar a tu espacio.</p>
+            <form id="auth-form">
+                <label id="name-field" class="hidden">Nombre
+                    <input id="name" name="nombre" autocomplete="name">
+                </label>
+                <label>Correo electrónico
+                    <input id="email" name="correo" type="email" autocomplete="email" required>
+                </label>
+                <label>Contraseña
+                    <input id="password" name="contraseña" type="password" autocomplete="current-password" minlength="8" required>
+                </label>
+                <p id="auth-error" class="error" role="alert"></p>
+                <button id="submit-auth" class="primary" type="submit">Iniciar sesión</button>
+            </form>
+            <button id="toggle-auth" class="text-button" type="button">¿No tienes cuenta? Regístrate</button>
+        </section>
+
+        <section id="app-view" class="app-view hidden">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">PORTAFOLIO · ESCRITORIO</p>
+                    <h1>Hola, <span id="user-name"></span></h1>
+                </div>
+                <button id="logout" class="secondary" type="button">Cerrar sesión</button>
+            </header>
+            <div class="workspace">
+                <nav id="route-nav" class="route-nav" aria-label="Rutas disponibles"></nav>
+                <section class="content-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <p class="eyebrow">TU ESPACIO</p>
+                            <h2 id="panel-title">Mi perfil</h2>
+                        </div>
+                        <span id="role-badge" class="badge"></span>
+                    </div>
+                    <p id="panel-error" class="error" role="alert"></p>
+                    <div id="panel-content" class="panel-content"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
