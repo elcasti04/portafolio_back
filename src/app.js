@@ -20,7 +20,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
 app.use(cors({
-    origin: ['http://localhost:5173', 'http://localhost:5174', 'https://portafolio-andres-castro.netlify.app', 'http://127.0.0.1:5500']
+    origin: ['http://localhost:5173', 'http://localhost:5174', 'https://portafolio-andres-castro.netlify.app', 'https://portafolioadmin.netlify.app/']
 }))
 
 app.use('/usuario', userRouter)
